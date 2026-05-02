@@ -13,11 +13,11 @@ export struct ListItems {
         .margin(StyleConstants.MARGIN_SMALL)
 
       Text(this.title)
-        .fontColor('#ff279efa')
+        .fontColor(StyleConstants.COLOR_LIST_ITEM_TEXT)
         .fontSize(StyleConstants.FONT_SIZE)
         .fontWeight(FontWeight.Medium)
     }
-    .backgroundColor('#ffe9eaee')
+    .backgroundColor(StyleConstants.COLOR_LIST_ITEM_BG)
     .margin(StyleConstants.MARGIN_SMALL)
     .borderRadius(StyleConstants.BORDER_RADIUS_LIST_ITEM)
     .shadow(1)

@@ -6,7 +6,7 @@ export interface Article {
   title: string
   description: string
   url: string
-  urlToImage: string
+  urlToImage: Resource | string
   publishedAt: string
   content: string
 }

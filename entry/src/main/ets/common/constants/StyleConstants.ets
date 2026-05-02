@@ -2,6 +2,15 @@ class StyleConstants {
   FULL_PERCENT = '100%';
   HALF_PERCENT = '70%';
 
+  // Colour constants — also registered in base/element/color.json (and dark/element/color.json
+  // for dark-mode overrides) under the names: color_primary, color_card_bg, color_button_back,
+  // color_list_item_bg, color_list_item_text. Use $r('app.color.color_primary') etc. when
+  // resource-system adaptive colours are needed directly in ArkUI modifiers.
+  COLOR_PRIMARY = '#ff279efa';       // also: $r('app.color.color_primary')
+  COLOR_CARD_BG = '#cc0071bc';       // also: $r('app.color.color_card_bg')
+  COLOR_BUTTON_BACK = '#363a3e';     // also: $r('app.color.color_button_back')
+  COLOR_LIST_ITEM_BG = '#ffe9eaee'; // also: $r('app.color.color_list_item_bg')
+  COLOR_LIST_ITEM_TEXT = '#ff279efa'; // also: $r('app.color.color_list_item_text')
 
   IMAGE_HEIGHT = 100;
   IMAGE_SMALL_WIDTH = 24;
@@ -33,7 +42,6 @@ class StyleConstants {
   LIST_ITEM_SPACING = 12;
 
   CARD_BG_COLOR = Color.Black;
-
 
 }
 

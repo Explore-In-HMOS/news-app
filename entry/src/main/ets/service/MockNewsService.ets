@@ -8,6 +8,7 @@ import { HEALTH_NEWS } from './mock/HealthMock';
 import { TECHNOLOGY_NEWS } from './mock/TechnologyMock';
 import { SCIENCE_NEWS } from './mock/ScienceMock';
 import { SPORTS_NEWS } from './mock/SportsMock';
+import { POLITICS_NEWS } from './mock/PoliticsMock';
 
 export class MockNewsService extends NewsService {
   getGeneralNewsData(): NewsResponse {
@@ -36,5 +37,9 @@ export class MockNewsService extends NewsService {
 
   getSportsNewsData(): NewsResponse {
     return SPORTS_NEWS;
+  }
+
+  getPoliticsNewsData(): NewsResponse {
+    return POLITICS_NEWS;
   }
 }

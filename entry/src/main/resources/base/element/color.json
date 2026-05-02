@@ -3,6 +3,26 @@
     {
       "name": "start_window_background",
       "value": "#FFFFFF"
+    },
+    {
+      "name": "color_primary",
+      "value": "#ff279efa"
+    },
+    {
+      "name": "color_card_bg",
+      "value": "#cc0071bc"
+    },
+    {
+      "name": "color_button_back",
+      "value": "#363a3e"
+    },
+    {
+      "name": "color_list_item_bg",
+      "value": "#ffe9eaee"
+    },
+    {
+      "name": "color_list_item_text",
+      "value": "#ff279efa"
     }
   ]
 }
