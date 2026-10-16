@@ -1,3 +1,5 @@
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+
 # News App
 
 A HarmonyOS ArkTS news reader app targeting **Huawei Watch 5**. Browse articles across 8 categories, bookmark favourites, and read full content in a scroll-friendly wearable layout. All data is served from a rich mock service — no real backend required.
